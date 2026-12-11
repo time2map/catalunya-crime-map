@@ -5,6 +5,7 @@ const es = {
     collapsePanel: "Contraer panel",
     expandPanel: "Expandir panel",
     aboutLink: "Sobre este mapa",
+    privacyLink: "Política de privacidad",
   },
   panel: {
     population: "Población",

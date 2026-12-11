@@ -5,6 +5,7 @@ const en = {
     collapsePanel: "Collapse panel",
     expandPanel: "Expand panel",
     aboutLink: "About this map",
+    privacyLink: "Privacy Policy",
   },
   panel: {
     population: "Population",

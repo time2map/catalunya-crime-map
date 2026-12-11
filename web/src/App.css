@@ -328,6 +328,7 @@ body {
 .legend-attribution a {
   color: rgba(148,163,184,0.7);
   text-decoration: none;
+  white-space: nowrap;
 }
 .legend-attribution a:hover { color: var(--text); }
 
