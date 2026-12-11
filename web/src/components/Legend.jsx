@@ -154,6 +154,8 @@ export default function Legend({ breaks, metric, references, sparklineMode, onCy
         <a href="https://openfreemap.org" target="_blank" rel="noopener noreferrer">OpenFreeMap</a>
         {" · "}
         <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">© OSM</a>
+        {" · "}
+        <a href="https://time2map.com/privacy-policy" target="_blank" rel="noopener noreferrer">{t("app.privacyLink")} ↗︎</a>
       </div>
     </div>
   );
