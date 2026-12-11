@@ -325,12 +325,25 @@ body {
   color: rgba(148,163,184,0.6);
   line-height: 1.4;
 }
-.legend-attribution a {
+.legend-attribution a,
+.legend-attribution button {
   color: rgba(148,163,184,0.7);
   text-decoration: none;
   white-space: nowrap;
 }
-.legend-attribution a:hover { color: var(--text); }
+.legend-attribution button {
+  padding: 0;
+  border: 0;
+  background: none;
+  font: inherit;
+  cursor: pointer;
+}
+.legend-attribution a:hover,
+.legend-attribution button:hover { color: var(--text); }
+
+/* Cookie banner (time2map.com/embed/consent.js, see index.html): bottom right, above the
+   "About this map" link and the year slider. */
+body > .consent-banner.is-embed { bottom: 108px; }
 
 /* ── About this map corner link ──────────────────────────── */
 .about-corner-link {
