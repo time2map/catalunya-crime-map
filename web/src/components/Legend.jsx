@@ -156,6 +156,9 @@ export default function Legend({ breaks, metric, references, sparklineMode, onCy
         <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">© OSM</a>
         {" · "}
         <a href="https://time2map.com/privacy-policy" target="_blank" rel="noopener noreferrer">{t("app.privacyLink")} ↗︎</a>
+        {" · "}
+        {/* reopens the cookie banner of time2map.com/embed/consent.js (see index.html) */}
+        <button type="button" data-consent-open>{t("app.cookieSettings")}</button>
       </div>
     </div>
   );

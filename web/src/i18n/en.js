@@ -6,6 +6,7 @@ const en = {
     expandPanel: "Expand panel",
     aboutLink: "About this map",
     privacyLink: "Privacy Policy",
+    cookieSettings: "Cookie settings",
   },
   panel: {
     population: "Population",
